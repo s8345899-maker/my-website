@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آرمین بشارت سبز فرداد | فروشگاه موبایل، لپ‌تاپ و قطعات کامپیوتر</title>
+    <meta name="description" content="فروشگاه آرمین بشارت سبز فرداد - موبایل، لپ‌تاپ، تبلت، قطعات کامپیوتر با ضمانت اصالت، ارسال فوری، مهلت تست ۷ روزه و خرید اقساطی">
+    <meta name="keywords" content="بازرگانی تلفن همراه، قطعات کامپیوتر، لپ تاپ، لوازم جانبی، واردات و صادرات، خدمات گمرکی">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <style>
+        :root { 
+            --primary: #0d6efd; 
+            --success: #198754; 
+            --warning: #ffc107; 
+            --danger: #dc3545; 
+            --teal: #20c997;
+            --purple: #6f42c1;
+            --pink: #e83e8c;
+        }
+        
+        body { 
+            font-family: 'Vazirmatn', sans-serif; 
+            background: #f8f9fa; 
+            color: #333; 
+            font-size: 0.9rem; 
+        }
+        
+        .navbar { 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+            background: white !important; 
+        }
+        
+        .logo-rect { 
+            height: 50px; 
+        }
+        
+        /* ویژگی‌ها */
+        .features-horizontal { 
+            display: flex; 
+            justify-content: space-between; 
+            gap: 8px; 
+            margin: 15px 0; 
+        }
+        
+        .feature-item { 
+            flex: 1; 
+            background: white; 
+            padding: 12px; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+            text-align: center; 
+            transition: 0.3s; 
+        }
+        
+        .feature-item:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 5px 12px rgba(0,0,0,0.12); 
+        }
+        
+        .feature-item i { 
+            font-size: 1.2rem; 
+            margin-bottom: 6px; 
+            display: block; 
+        }
+        
+        .feature-item h6 { 
+            font-size: 0.8rem; 
+            margin: 0; 
+        }
+        
+        /* اسکرول افقی */
+        .horizontal-scroll { 
+            display: flex; 
+            overflow-x: auto; 
+            padding: 15px 0; 
+            gap: 15px; 
+            scroll-behavior: smooth; 
+        }
+        
+        .horizontal-scroll::-webkit-scrollbar { 
+            height: 6px; 
+        }
+        
+        .horizontal-scroll::-webkit-scrollbar-track { 
+            background: #f1f1f1; 
+            border-radius: 8px; 
+        }
+        
+        .horizontal-scroll::-webkit-scrollbar-thumb { 
+            background: #c1c1c1; 
+            border-radius: 8px; 
+        }
+        
+        .horizontal-scroll::-webkit-scrollbar-thumb:hover { 
+            background: #a8a8a8; 
+        }
+        
+        /* بخش‌های مختلف */
+        .section-title { 
+            background: linear-gradient(90deg, var(--primary), var(--teal)); 
+            color: white; 
+            padding: 12px; 
+            border-radius: 8px; 
+            margin-bottom: 15px; 
+            text-align: center; 
+            font-size: 1.1rem; 
+        }
+        
+        /* هیرو سکشن */
+        .hero-section { 
+            background: linear-gradient(135deg, var(--primary), var(--purple)); 
+            color: white; 
+            padding: 40px 0; 
+            text-align: center; 
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="%23ffffff" opacity="0.1"><polygon points="0,0 1000,50 1000,100 0,100"/></svg>') no-repeat;
+            background-size: cover;
+        }
+        
+        .hero-title { 
+            font-size: 1.8rem; 
+            font-weight: bold; 
+            margin-bottom: 15px; 
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3); 
+        }
+        
+        .hero-subtitle { 
+            font-size: 1.1rem; 
+            margin-bottom: 20px; 
+            opacity: 0.9; 
+        }
+        
+        .hero-tags { 
+            display: flex; 
+            justify-content: center; 
+            gap: 15px; 
+            flex-wrap: wrap; 
+            margin-top: 20px; 
+        }
+        
+        .hero-tag { 
+            background: rgba(255,255,255,0.2); 
+            padding: 8px 15px; 
+            border-radius: 20px; 
+            font-size: 0.9rem; 
+            transition: 0.3s;
+        }
+        
+        .hero-tag:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+        
+        /* محصولات پرفروش */
+        .best-sellers-section {
+    padding: 40px 0;
+    background: white;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    margin-bottom: 20px;
+    border: 1px solid #eee;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.product-card-body {
+    padding: 15px;
+}
+
+.product-card-body h5 {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.product-price {
+    font-weight: bold;
+    color: var(--success);
+    font-size: 1rem;
+}
+
+.product-original-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.8rem;
+    margin-left: 8px;
+}
+
+.product-discount {
+    background: var(--danger);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+/* دسته‌بندی‌ها */
+.categories-section {
+    padding: 40px 0;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+.category-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.category-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--primary), var(--teal));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* بلک فرایدی */
+.black-friday-section { 
+    background: linear-gradient(135deg, #000000, #333333); 
+    color: white; 
+    padding: 40px 0; 
+}
+
+.black-friday-card { 
+    min-width: 240px; 
+    background: #222; 
+    border-radius: 8px; 
+    overflow: hidden; 
+    box-shadow: 0 4px 12px rgba(255, 204, 0, 0.3); 
+    transition: 0.3s; 
+}
+
+.black-friday-card:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(255, 204, 0, 0.5); 
+}
+
+.black-friday-card img { 
+    width: 100%; 
+    height: 150px; 
+    object-fit: cover; 
+}
+
+.black-friday-card-body { 
+    padding: 12px; 
+}
+
+.black-friday-card-body h5 { 
+    font-size: 0.95rem; 
+}
+
+.original-price { 
+    text-decoration: line-through; 
+    color: #aaa; 
+    font-size: 0.8rem; 
+}
+
+.black-friday-price { 
+    color: #ffcc00; 
+    font-weight: bold; 
+    font-size: 1rem; 
+}
+
+/* مزایده */
+.auction-section { 
+    background: linear-gradient(135deg, var(--success), var(--primary)); 
+    color: white; 
+    padding: 40px 0; 
+}
+
+.auction-card { 
+    min-width: 240px; 
+    background: white; 
+    color: #333; 
+    border-radius: 8px; 
+    overflow: hidden; 
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3); 
+    transition: 0.3s; 
+}
+
+.auction-card:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(220, 53, 69, 0.5); 
+}
+
+.auction-card img { 
+    width: 100%; 
+    height: 150px; 
+    object-fit: cover; 
+}
+
+.auction-card-body { 
+    padding: 12px; 
+}
+
+.auction-card-body h5 { 
+    font-size: 0.95rem; 
+}
+
+.auction-timer { 
+    background: var(--danger); 
+    color: white; 
+    padding: 8px; 
+    border-radius: 5px; 
+    text-align: center; 
+    margin-top: 8px; 
+    font-size: 0.9rem; 
+}
+
+/* فرصت‌های ویژه */
+.special-offers-section { 
+    background: linear-gradient(135deg, var(--purple), var(--pink)); 
+    color: white; 
+    padding: 40px 0; 
+}
+
+.special-offers-card { 
+    min-width: 240px; 
+    background: white; 
+    color: #333; 
+    border-radius: 8px; 
+    overflow: hidden; 
+    box-shadow: 0 4px 12px rgba(32, 201, 151, 0.3); 
+    transition: 0.3s; 
+}
+
+.special-offers-card:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(32, 201, 151, 0.5); 
+}
+
+.special-offers-card img { 
+    width: 100%; 
+    height: 150px; 
+    object-fit: cover; 
+}
+
+.special-offers-card-body { 
+    padding: 12px; 
+}
+
+.special-offers-card-body h5 { 
+    font-size: 0.95rem; 
+}
+
+.special-offers-badge { 
+    background: var(--teal); 
+    color: white; 
+    padding: 4px 8px; 
+    border-radius: 4px; 
+    font-size: 0.7rem; 
+}
+
+/* نظرات مشتریان */
+.testimonials-section { 
+    padding: 40px 0; 
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef); 
+}
+
+.testimonial-card { 
+    background: white; 
+    border-radius: 12px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+    padding: 20px; 
+    margin: 10px; 
+    transition: 0.3s; 
+    position: relative; 
+}
+
+.testimonial-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15); 
+}
+
+.testimonial-card:before { 
+    content: """; 
+    position: absolute; 
+    top: 8px; 
+    right: 15px; 
+    font-size: 45px; 
+    color: #f1f1f1; 
+    font-family: Georgia, serif; 
+}
+
+.testimonial-avatar { 
+    width: 55px; 
+    height: 55px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 2px solid var(--primary); 
+    margin-left: 12px; 
+}
+
+.testimonial-rating { 
+    color: #ffc107; 
+    margin: 8px 0; 
+    font-size: 0.8rem; 
+}
+
+/* جدول مقایسه قیمت */
+.comparison-table { 
+    background: white; 
+    border-radius: 12px; 
+    overflow: hidden; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+    margin: 30px 0; 
+}
+
+.comparison-table th { 
+    background: var(--primary); 
+    color: white; 
+    text-align: center; 
+    padding: 12px; 
+    font-size: 0.85rem; 
+}
+
+.comparison-table td { 
+    text-align: center; 
+    padding: 10px; 
+    border-bottom: 1px solid #eee; 
+    font-size: 0.8rem; 
+}
+
+.our-price { 
+    background: #d4edda; 
+    font-weight: bold; 
+}
+
+.savings { 
+    color: var(--success); 
+    font-weight: bold; 
+}
+
+/* فوتر */
+.main-footer { 
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d); 
+    color: white; 
+    padding: 30px 0 15px; 
+    font-size: 0.8rem; 
+}
+
+.footer-links h5 { 
+    border-bottom: 2px solid var(--primary); 
+                padding-bottom: 8px; 
+            margin-bottom: 15px; 
+            font-size: 0.9rem; 
+        }
+        
+        .footer-links ul { 
+            list-style: none; 
+            padding: 0; 
+        }
+        
+        .footer-links li { 
+            margin-bottom: 8px; 
+        }
+        
+        .footer-links a { 
+            color: #ddd; 
+            text-decoration: none; 
+            transition: 0.3s; 
+            font-size: 0.8rem; 
+        }
+        
+        .footer-links a:hover { 
+            color: var(--primary); 
+            padding-right: 3px; 
+        }
+        
+        .footer-about { 
+            border-right: 1px solid #444; 
+            padding-right: 20px; 
+        }
+        
+        .footer-bottom { 
+            border-top: 1px solid #444; 
+            padding-top: 15px; 
+            margin-top: 20px; 
+            text-align: center; 
+            font-size: 0.75rem; 
+        }
+        
+        .social-icons a { 
+            display: inline-block; 
+            width: 35px; 
+            height: 35px; 
+            background: #444; 
+            border-radius: 50%; 
+            text-align: center; 
+            line-height: 35px; 
+            margin-left: 8px; 
+            transition: 0.3s; 
+            font-size: 1rem; 
+        }
+        
+        .social-icons a:hover { 
+            background: var(--primary); 
+            transform: translateY(-3px); 
+        }
+        
+        /* دکمه‌های شناور */
+        .floating-btn { 
+            position: fixed; 
+            left: 12px; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            z-index: 9999; 
+        }
+        
+        .floating-btn a { 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            margin: 10px 0; 
+            width: 45px; 
+            height: 45px; 
+            border-radius: 50%; 
+            text-align: center; 
+            font-size: 1.2rem; 
+            color: white; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3); 
+        }
+        
+        .countdown { 
+            font-size: 1rem; 
+            font-weight: bold; 
+            color: var(--danger); 
+        }
+        
+        /* مجوزها */
+        .certificates { 
+            display: flex; 
+            justify-content: center; 
+            gap: 15px; 
+            margin-top: 15px; 
+        }
+        
+        .certificate {
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    overflow: hidden; /* اضافه شده برای جلوگیری از بیرون زدن تصاویر */
+    padding: 5px; /* اضافه شده برای فاصله داخلی */
+}
+
+.certificate img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+        
+        /* استایل‌های جدید */
+        .stats-section {
+            padding: 40px 0;
+            background: linear-gradient(135deg, var(--primary), var(--purple));
+            color: white;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        
+        .newsletter-section {
+            background: linear-gradient(135deg, var(--teal), var(--primary));
+            color: white;
+            padding: 40px 0;
+        }
+        
+        .brands-section {
+            padding: 40px 0;
+            background: white;
+        }
+        
+        .brand-logo {
+            height: 60px;
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: 0.3s;
+        }
+        
+        .brand-logo:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Floating Contact Buttons -->
+<div class="floating-btn">
+    <a href="https://wa.me/989012429651" class="bg-success"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://t.me/09012429651" class="bg-info"><i class="fab fa-telegram"></i></a>
+    <a href="sms:09012429651" class="bg-primary"><i class="fas fa-sms"></i></a>
+    <a href="https://instagram.com/absf.co" class="bg-danger"><i class="fab fa-instagram"></i></a>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="https://i.ibb.co/YTXbPH3B/logo.webp" alt="آرمین بشارت سبز فرداد" class="logo-rect">
+        </a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+                <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link fw-bold active" href="#">خانه</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">محصولات</a></li>
+                <li class="nav-item"><a class="nav-link" href="installment.html">خرید اقساطی</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">درباره ما</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">تماس با ما</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <h1 class="hero-title">شرکت خصوصی بازرگانی آرمین بشارت سبز فرداد</h1>
+        <p class="hero-subtitle">ارائه کننده محصولات دیجیتال با کیفیت و خدمات پس از فروش معتبر</p>
+        <div class="hero-tags">
+            <span class="hero-tag">موبایل</span>
+            <span class="hero-tag">لپ‌تاپ</span>
+            <span class="hero-tag">تبلت</span>
+            <span class="hero-tag">قطعات کامپیوتر</span>
+            <span class="hero-tag">لوازم جانبی اصل</span>
+        </div>
+        <div class="mt-4">
+            <a href="products.html" class="btn btn-warning btn-lg me-2">مشاهده محصولات</a>
+            <a href="installment.html" class="btn btn-outline-light btn-lg">خرید اقساطی</a>
+        </div>
+    </div>
+</section>
+
+<!-- Features Horizontal -->
+<section class="py-4">
+    <div class="container">
+        <div class="features-horizontal">
+            <div class="feature-item">
+                <i class="fas fa-truck text-success"></i>
+                <h6>ارسال فوری</h6>
+                <small class="text-muted">ارسال به سراسر کشور</small>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-shield-alt text-primary"></i>
+                <h6>ضمانت اصالت کالا</h6>
+                <small class="text-muted">تضمین کیفیت و اصالت</small>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-undo text-warning"></i>
+                <h6>۷ روز مهلت تست</h6>
+                <small class="text-muted">تضمین رضایت مشتری</small>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-gift text-danger"></i>
+                <h6>اشانتیون در هر خرید</h6>
+                <small class="text-muted">هدیه ویژه برای شما</small>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-credit-card text-teal"></i>
+                <h6>خرید اقساطی</h6>
+                <small class="text-muted">بدون ضامن و مدارک</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- آمار و ارقام -->
+<section class="stats-section">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-number">۵۰۰۰+</div>
+                    <div class="stat-label">مشتری راضی</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-number">۱۵۰+</div>
+                    <div class="stat-label">محصول متنوع</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-number">۳+</div>
+                    <div class="stat-label">سال تجربه</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-number">۹۸%</div>
+                    <div class="stat-label">رضایت مشتریان</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- محصولات پرفروش -->
+<section class="best-sellers-section">
+    <div class="container">
+        <div class="section-title">
+            <h2 class="mb-0">محصولات پرفروش</h2>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="position-relative">
+                        <img src="https://via.placeholder.com/300x200/007bff/ffffff?text=iPhone+15+Pro" alt="آیفون ۱۵ پرو">
+                        <span class="product-discount">۱۵٪</span>
+                    </div>
+                    <div class="product-card-body">
+                        <h5>آیفون ۱۵ پرو ۱۲۸ گیگ</h5>
+                        <p class="text-muted small">رنگ تیتانیوم آبی - سالم و فابریک</p>
+                                                <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="product-price">۴۸,۹۰۰,۰۰۰ تومان</span>
+                                <span class="product-original-price">۵۷,۵۰۰,۰۰۰</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-primary btn-sm w-100">افزودن به سبد</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="position-relative">
+                        <img src="https://via.placeholder.com/300x200/28a745/ffffff?text=S24+Ultra" alt="سامسونگ S24 اولترا">
+                        <span class="product-discount">۱۲٪</span>
+                    </div>
+                    <div class="product-card-body">
+                        <h5>سامسونگ S24 اولترا 256G</h5>
+                        <p class="text-muted small">رنگ بنفش - گارانتی 18 ماهه</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="product-price">۵۲,۵۰۰,۰۰۰ تومان</span>
+                                <span class="product-original-price">۵۹,۶۰۰,۰۰۰</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-primary btn-sm w-100">افزودن به سبد</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="position-relative">
+                        <img src="https://via.placeholder.com/300x200/dc3545/ffffff?text=MacBook+Pro" alt="مک‌بوک پرو">
+                        <span class="product-discount">۱۰٪</span>
+                    </div>
+                    <div class="product-card-body">
+                        <h5>مک‌بوک پرو 16 اینچ M3</h5>
+                        <p class="text-muted small">1TB SSD - 32GB RAM - نو</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="product-price">۱۱۵,۰۰۰,۰۰۰ تومان</span>
+                                <span class="product-original-price">۱۲۷,۸۰۰,۰۰۰</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-primary btn-sm w-100">افزودن به سبد</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="product-card">
+                    <div class="position-relative">
+                        <img src="https://via.placeholder.com/300x200/6f42c1/ffffff?text=iPad+Pro" alt="آیپد پرو">
+                        <span class="product-discount">۸٪</span>
+                    </div>
+                    <div class="product-card-body">
+                        <h5>آیپد پرو 12.9 اینچ 2024</h5>
+                        <p class="text-muted small">256GB - Wi-Fi - رنگ Space Gray</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="product-price">۴۲,۹۰۰,۰۰۰ تومان</span>
+                                <span class="product-original-price">۴۶,۶۰۰,۰۰۰</span>
+                            </div>
+                        </div>
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-primary btn-sm w-100">افزودن به سبد</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <a href="products.html" class="btn btn-outline-primary">مشاهده همه محصولات</a>
+        </div>
+    </div>
+</section>
+
+<!-- دسته‌بندی‌ها -->
+<section class="categories-section">
+    <div class="container">
+        <div class="section-title">
+            <h2 class="mb-0">دسته‌بندی محصولات</h2>
+        </div>
+        <div class="row">
+            <div class="col-lg-3 col-md-6">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h5>موبایل و تبلت</h5>
+                    <p class="text-muted small">انواع گوشی و تبلت با گارانتی</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm">مشاهده</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h5>لپ‌تاپ و کامپیوتر</h5>
+                    <p class="text-muted small">لپ‌تاپ، آل این وان و PC</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm">مشاهده</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h5>قطعات کامپیوتر</h5>
+                    <p class="text-muted small">پردازنده، رم، هارد و...</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm">مشاهده</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h5>لوازم جانبی</h5>
+                    <p class="text-muted small">هدفون، پاوربانک، قاب و...</p>
+                    <a href="#" class="btn btn-outline-primary btn-sm">مشاهده</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- برندهای معتبر -->
+<section class="brands-section">
+    <div class="container">
+        <h2 class="text-center mb-4">برندهای معتبر</h2>
+                <div class="row align-items-center">
+            <div class="col-6 col-md-3 text-center mb-4">
+                <img src="https://via.placeholder.com/150x60/000000/ffffff?text=Apple" alt="اپل" class="brand-logo">
+            </div>
+            <div class="col-6 col-md-3 text-center mb-4">
+                <img src="https://via.placeholder.com/150x60/1428a0/ffffff?text=Samsung" alt="سامسونگ" class="brand-logo">
+            </div>
+            <div class="col-6 col-md-3 text-center mb-4">
+                <img src="https://via.placeholder.com/150x60/0071c5/ffffff?text=ASUS" alt="ایسوس" class="brand-logo">
+            </div>
+            <div class="col-6 col-md-3 text-center mb-4">
+                <img src="https://via.placeholder.com/150x60/e11b22/ffffff?text=MSI" alt="ام اس آی" class="brand-logo">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- بلک فرایدی -->
+<section class="black-friday-section">
+    <div class="container">
+        <div class="section-title" style="background: linear-gradient(90deg, #ff0000, #ffcc00); color: #000;">
+            <h2 class="mb-0">حراج بلک فرایدی</h2>
+        </div>
+        <div class="horizontal-scroll">
+            <!-- محتوای بلک فرایدی مشابه قبلی -->
+            <div class="black-friday-card">
+                <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=iPhone+16+Pro+Max" alt="آیفون ۱۶ پرو مکس">
+                <div class="black-friday-card-body">
+                    <h5>آیفون ۱۶ پرو مکس</h5>
+                    <p class="original-price">۸۵,۰۰۰,۰۰۰ تومان</p>
+                    <p class="black-friday-price">۶۵,۰۰۰,۰۰۰ تومان</p>
+                    <a href="#" class="btn btn-warning w-100 btn-sm">خرید بلک فرایدی</a>
+                </div>
+            </div>
+            <div class="black-friday-card">
+                <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=Samsung+S24+Ultra" alt="سامسونگ اس ۲۴ اولترا">
+                <div class="black-friday-card-body">
+                    <h5>سامسونگ اس ۲۴ اولترا</h5>
+                    <p class="original-price">۵۵,۰۰۰,۰۰۰ تومان</p>
+                    <p class="black-friday-price">۴۲,۰۰۰,۰۰۰ تومان</p>
+                    <a href="#" class="btn btn-warning w-100 btn-sm">خرید بلک فرایدی</a>
+                </div>
+            </div>
+            <div class="black-friday-card">
+                <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=MacBook+Pro+16" alt="مک‌بوک پرو ۱۶">
+                <div class="black-friday-card-body">
+                    <h5>مک‌بوک پرو ۱۶</h5>
+                    <p class="original-price">۱۲۰,۰۰۰,۰۰۰ تومان</p>
+                    <p class="black-friday-price">۹۵,۰۰۰,۰۰۰ تومان</p>
+                    <a href="#" class="btn btn-warning w-100 btn-sm">خرید بلک فرایدی</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- مزایده -->
+<section class="auction-section">
+    <div class="container">
+        <div class="section-title" style="background: linear-gradient(90deg, #dc3545, #ff6b6b);">
+            <h2 class="mb-0">مزایده زنده</h2>
+        </div>
+        <div class="horizontal-scroll">
+            <!-- محتوای مزایده مشابه قبلی -->
+            <div class="auction-card">
+                <img src="https://via.placeholder.com/300x200/198754/FFFFFF?text=iPhone+15+Pro" alt="آیفون ۱۵ پرو">
+                <div class="auction-card-body">
+                    <h5>آیفون ۱۵ پرو</h5>
+                    <p>قیمت فعلی: ۴۵,۰۰۰,۰۰۰ تومان</p>
+                    <div class="auction-timer">
+                        <div class="countdown" id="timer1">۰۰:۲۳:۴۵:۱۲</div>
+                    </div>
+                    <a href="#" class="btn btn-danger w-100 mt-2 btn-sm">شرکت در مزایده</a>
+                </div>
+            </div>
+            <div class="auction-card">
+                <img src="https://via.placeholder.com/300x200/198754/FFFFFF?text=Galaxy+Z+Fold+5" alt="گلکسی زد فولد ۵">
+                <div class="auction-card-body">
+                    <h5>گلکسی زد فولد ۵</h5>
+                    <p>قیمت فعلی: ۵۲,۰۰۰,۰۰۰ تومان</p>
+                    <div class="auction-timer">
+                        <div class="countdown" id="timer2">۰۰:۱۸:۳۲:۰۵</div>
+                    </div>
+                    <a href="#" class="btn btn-danger w-100 mt-2 btn-sm">شرکت در مزایده</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- فرصت‌های ویژه -->
+<section class="special-offers-section">
+    <div class="container">
+        <div class="section-title" style="background: linear-gradient(90deg, #20c997, #0dcaf0);">
+            <h2 class="mb-0">فرصت‌های ویژه</h2>
+        </div>
+        <div class="horizontal-scroll">
+            <!-- محتوای فرصت‌های ویژه مشابه قبلی -->
+            <div class="special-offers-card">
+                <img src="https://via.placeholder.com/300x200/6f42c1/FFFFFF?text=iPhone+14+No+Box" alt="آیفون ۱۴ بدون جعبه">
+                <div class="special-offers-card-body">
+                    <span class="special-offers-badge">بدون جعبه</span>
+                    <h5 class="mt-2">آیفون ۱۴</h5>
+                    <p>گوشی کاملاً سالم و تست شده - فقط جعبه ندارد</p>
+                    <p class="text-success fw-bold">۳۲,۰۰۰,۰۰۰ تومان</p>
+                    <a href="#" class="btn btn-primary w-100 btn-sm">خرید اقساطی</a>
+                </div>
+            </div>
+            <div class="special-offers-card">
+                <img src="https://via.placeholder.com/300x200/6f42c1/FFFFFF?text=Samsung+S23+Battery" alt="سامسونگ اس ۲۳ باتری">
+                <div class="special-offers-card-body">
+                    <span class="special-offers-badge">باتری ضعیف</span>
+                    <h5 class="mt-2">سامسونگ اس ۲۳</h5>
+                    <p>گوشی فابریک - فقط باتری ضعیف شده است</p>
+                    <p class="text-success fw-bold">۲۸,۰۰۰,۰۰۰ تومان</p>
+                    <a href="#" class="btn btn-primary w-100 btn-sm">خرید اقساطی</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- نظرات مشتریان -->
+<section class="testimonials-section">
+    <div class="container">
+        <h2 class="text-center mb-4" style="font-size: 1.3rem;">نظرات مشتریان راضی</h2>
+        <div class="row">
+            <div class="col-md-4">
+                            <div class="col-md-4">
+                <div class="testimonial-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://via.placeholder.com/70/007bff/ffffff?text=ع" alt="علی" class="testimonial-avatar">
+                        <div>
+                            <h5 class="mb-1" style="font-size: 0.9rem;">علی محمدی</h5>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mb-0" style="font-size: 0.8rem;">"خرید بسیار عالی از این فروشگاه داشتم. گوشی آیفون ۱۵ پرو رو با قیمت فوق العاده و ضمانت اصالت خریدم. ارسال فوری و بسته بندی حرفه‌ای داشت."</p>
+                    <small class="text-muted mt-2 d-block" style="font-size: 0.7rem;">تهران - ۱۴۰۳/۰۸/۱۵</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://via.placeholder.com/70/28a745/ffffff?text=ز" alt="زهرا" class="testimonial-avatar">
+                        <div>
+                            <h5 class="mb-1" style="font-size: 0.9rem;">زهرا کریمی</h5>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mb-0" style="font-size: 0.8rem;">"لپ‌تاپ مک‌بوک رو به صورت اقساطی خریدم. پروسه بسیار ساده و بدون دردسر بود. پشتیبانی عالی و پاسخگویی سریع به سوالاتم داشتند."</p>
+                    <small class="text-muted mt-2 d-block" style="font-size: 0.7rem;">شیراز - ۱۴۰۳/۰۸/۱۲</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://via.placeholder.com/70/dc3545/ffffff?text=م" alt="محمد" class="testimonial-avatar">
+                        <div>
+                            <h5 class="mb-1" style="font-size: 0.9rem;">محمد رضایی</h5>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mb-0" style="font-size: 0.8rem;">"مهلت تست ۷ روزه واقعاً فوق العاده است. گوشی رو تست کردم و از سلامت کاملش مطمئن شدم. اشانتیون هم هدیه دادن که جایزه خوبی بود."</p>
+                    <small class="text-muted mt-2 d-block" style="font-size: 0.7rem;">اصفهان - ۱۴۰۳/۰۸/۱۰</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- جدول مقایسه قیمت -->
+<section class="py-4 bg-white">
+    <div class="container">
+        <h2 class="text-center mb-3" style="font-size: 1.3rem;">ما همیشه ارزان‌تریم!</h2>
+        <p class="lead text-center mb-4" style="font-size: 0.9rem;">مقایسه قیمت با فروشگاه‌های معتبر دیگر</p>
+        
+        <div class="comparison-table">
+            <table class="table table-striped table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th>محصول</th>
+                        <th>دیجی‌کالا</th>
+                        <th>تکنولایف</th>
+                        <th>ترب</th>
+                        <th>آرمین بشارت</th>
+                        <th>صرفه‌جویی</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>آیفون ۱۶ پرو مکس</td>
+                        <td>۸۸,۰۰۰,۰۰۰ تومان</td>
+                        <td>۸۶,۵۰۰,۰۰۰ تومان</td>
+                        <td>۸۷,۲۰۰,۰۰۰ تومان</td>
+                        <td class="our-price">۷۹,۹۰۰,۰۰۰ تومان</td>
+                        <td class="savings">۸,۱۰۰,۰۰۰ تومان</td>
+                    </tr>
+                    <tr>
+                        <td>سامسونگ S24 اولترا</td>
+                        <td>۵۷,۸۰۰,۰۰۰ تومان</td>
+                        <td>۵۶,۹۰۰,۰۰۰ تومان</td>
+                        <td>۵۷,۳۰۰,۰۰۰ تومان</td>
+                        <td class="our-price">۵۲,۵۰۰,۰۰۰ تومان</td>
+                        <td class="savings">۵,۳۰۰,۰۰۰ تومان</td>
+                    </tr>
+                    <tr>
+                        <td>مک‌بوک پرو ۱۶</td>
+                        <td>۱۲۵,۰۰۰,۰۰۰ تومان</td>
+                        <td>۱۲۳,۵۰۰,۰۰۰ تومان</td>
+                        <td>۱۲۴,۲۰۰,۰۰۰ تومان</td>
+                        <td class="our-price">۱۱۵,۰۰۰,۰۰۰ تومان</td>
+                        <td class="savings">۱۰,۰۰۰,۰۰۰ تومان</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- خبرنامه -->
+<section class="newsletter-section">
+    <div class="container text-center">
+        <h2 style="font-size: 1.5rem;">عضویت در خبرنامه</h2>
+        <p style="font-size: 1rem;">تخفیف‌ها و محصولات جدید را از دست ندهید</p>
+        <form class="row justify-content-center g-2 mt-4">
+            <div class="col-md-4">
+                <input type="email" class="form-control" placeholder="ایمیل خود را وارد کنید">
+            </div>
+            <div class="col-md-3">
+                <input type="tel" class="form-control" placeholder="شماره موبایل">
+            </div>
+            <div class="col-auto">
+                <button class="btn btn-warning">عضویت در خبرنامه</button>
+            </div>
+        </form>
+        <p class="mt-3 small">با عضویت در خبرنامه از آخرین تخفیف‌ها و محصولات جدید مطلع شوید</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="row">
+            <!-- درباره شرکت -->
+            <div class="col-lg-4 col-md-6 footer-about">
+                <h4 class="mb-3" style="font-size: 1rem;">شرکت خصوصی بازرگانی آرمین بشارت سبز فرداد</h4>
+                <p class="mb-3">
+                    بازرگانی آرمین بشارت سبز فرداد، با تمرکز بر ارائه محصولات و خدمات با کیفیت در حوزه بازرگانی، 
+                    به عنوان یکی از پیشروان این صنعت شناخته می‌شود. این شرکت با ارائه طیف گسترده‌ای از کالاها شامل 
+                    تلفن همراه، لپ‌تاپ، تبلت، قطعات کامپیوتر و لوازم جانبی، همچنین خدمات واردات و صادرات و گمرکی، 
+                    همواره در تلاش است رضایت مشتریان را جلب نماید.
+                </p>
+                <div class="social-icons">
+                    <a href="https://wa.me/989012429651" class="bg-success"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://t.me/09012429651" class="bg-info"><i class="fab fa-telegram"></i></a>
+                    <a href="sms:09012429651" class="bg-primary"><i class="fas fa-sms"></i></a>
+                    <a href="https://instagram.com/absf.co" class="bg-danger"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- لینک های سریع -->
+            <div class="col-lg-2 col-md-6 footer-links">
+                <h5>لینک های سریع</h5>
+                <ul>
+                    <li><a href="#">خانه</a></li>
+                    <li><a href="products.html">محصولات</a></li>
+                    <li><a href="installment.html">خرید اقساطی</a></li>
+                    <li><a href="about.html">درباره ما</a></li>
+                    <li><a href="contact.html">تماس با ما</a></li>
+                </ul>
+            </div>
+
+            <!-- خدمات -->
+            <div class="col-lg-3 col-md-6 footer-links">
+                <h5>خدمات ما</h5>
+                <ul>
+                    <li><a href="#">فروش موبایل و تبلت</a></li>
+                    <li><a href="#">فروش لپ‌تاپ و کامپیوتر</a></li>
+                    <li><a href="#">قطعات کامپیوتر</a></li>
+                    <li><a href="#">لوازم جانبی</a></li>
+                    <li><a href="#">خدمات گمرکی</a></li>
+                    <li><a href="#">واردات و صادرات</a></li>
+                </ul>
+            </div>
+
+            <!-- اطلاعات تماس -->
+<div class="col-lg-3 col-md-6 footer-links">
+    <h5>تماس با ما</h5>
+    <ul class="contact-info">
+        <li class="mb-2">
+            <i class="fas fa-phone me-2"></i>
+            <span>۰۹۰۱۲۴۲۹۶۵۱</span>
+        </li>
+        <li class="mb-2">
+            <i class="fas fa-envelope me-2"></i>
+            <span>s8345899@gmail.com</span>
+        </li>
+        <li class="mb-2">
+            <i class="fas fa-map-marker-alt me-2"></i>
+            <span>استان فارس، شهرستان کازرون، بخش مرکزی، شهر کازرون، محله مصلی، خیابان امام خمینی (س شکیبا)، خیابان ولی عصر، پلاک ۰، طبقه سوم</span>
+        </li>
+        <li>
+            <i class="fas fa-clock me-2"></i>
+            <span>ساعات کاری: همه روزه ۹:۰۰ تا ۲۱:۰۰</span>
+        </li>
+    </ul>
+    
+    <!-- مجوزها -->
+<div class="certificates mt-3">
+    <a href="https://example.com/enamad-page" target="_blank" class="certificate-link">
+        <div class="certificate">
+            <img src="https://i.ibb.co/7dzdt1hR/senf-logo.webp" alt="سازمان نظام صنفی رایانه‌ای کشور">
+        </div>
+    </a>
+    <a href="https://fundlane.site/e-NAMAD.ir" target="_blank" class="certificate-link">
+        <div class="certificate">
+            <img src="https://i.ibb.co/JWzjgsVw/e-NAMAD-logo.webp" alt="اینماد">
+        </div>
+    </a>
+    <a href="https://example.com/sazmandehi-page" target="_blank" class="certificate-link">
+        <div class="certificate">
+            <img src="https://i.ibb.co/DPPZyz4D/sazmandehi-logo.webp" alt="سازماندهی سایت های اینترنتی">
+        </div>
+    </a>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="row">
+                <div class="col-md-6">
+<p class="mb-0">&copy; ۱۴۰۰ شرکت خصوصی بازرگانی آرمین بشارت سبز فرداد - تمامی حقوق محفوظ است</p>
+                </div>
+                <div class="col-md-6">
+                    <p class="mb-0">تاریخ تاسیس: ۱۴۰۰/۱۱/۱۲ | شماره ثبت: ۲۶۹۰ | کد اقتصادی: ۱۴۰۱۰۷۴۹۰۱۶</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// تایمر مزایده
+function startTimer(elementId, initialTime) {
+    let time = initialTime;
+    setInterval(() => {
+        time--;
+        if (time < 0) time = 86399;
+        const h = String(Math.floor(time / 3600)).padStart(2, '0');
+        const m = String(Math.floor((time % 3600) / 60)).padStart(2, '0');
+        const s = String(time % 60).padStart(2, '0');
+        document.getElementById(elementId).innerText = `${h}:${m}:${s}`;
+    }, 1000);
+}
+
+// راه‌اندازی تایمرها برای محصولات مختلف
+startTimer('timer1', 86399);
+startTimer('timer2', 67325);
+
+// اسکرول افقی با ماوس
+document.querySelectorAll('.horizontal-scroll').forEach(scrollContainer => {
+    let isDown = false;
+    let startX;
+    let scrollLeft;
+
+    scrollContainer.addEventListener('mousedown', (e) => {
+        isDown = true;
+        startX = e.pageX - scrollContainer.offsetLeft;
+        scrollLeft = scrollContainer.scrollLeft;
+    });
+
+    scrollContainer.addEventListener('mouseleave', () => {
+        isDown = false;
+    });
+
+    scrollContainer.addEventListener('mouseup', () => {
+        isDown = false;
+    });
+
+    scrollContainer.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - scrollContainer.offsetLeft;
+        const walk = (x - startX) * 2;
+        scrollContainer.scrollLeft = scrollLeft - walk;
+    });
+});
+
+// انیمیشن اسکرول
+document.addEventListener('DOMContentLoaded', function() {
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+
+    // مشاهده عناصر برای انیمیشن
+    const animatedElements = document.querySelectorAll('.product-card, .category-card, .testimonial-card');
+    animatedElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+    });
+});
+</script>
+</body>
+</html>
